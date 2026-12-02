@@ -3,167 +3,248 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Tanmay Parial — Software Developer & Data Analyst, B.Tech IT, Medinipur, India">
   <title>Tanmay Parial | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="cursor"></div>
 
   <!-- Header -->
-  <header>
-    <h1 class="logo">Tanmay<span>Parial</span></h1>
-    <nav>
-      <ul>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#research">Research</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
+  <header class="header" id="header">
+    <a href="#home" class="brand"><span class="dot"></span><strong>Tanmay</strong><span class="muted">Software Developer</span></a>
+    <nav class="nav" id="nav">
+      <a href="#resume">Resume</a>
+      <a href="#projects">Projects</a>
+      <a href="#research">Research</a>
+      <a href="#contact">Contact</a>
     </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
   </header>
 
-  <!-- Hero Section -->
-  <section class="hero">
-    <div class="hero-text">
-      <h2>Hi, I'm <span>Tanmay Parial</span></h2>
-      <p>A passionate <b>Data Analyst</b> and <b>Machine Learning Enthusiast</b> turning data into stories and insights.</p>
-      <a href="#projects" class="btn">Explore My Work</a>
-    </div>
-    <div class="hero-img">
-      <img src="Tanmay.png" alt="Data Analyst working">
-    </div>
-  </section>
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <figure class="portrait reveal">
+        <div class="frame">
+          <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+          <div class="circle"><img src="Me.jpeg" alt="Portrait of Tanmay Parial" data-fallback="TP"></div>
+        </div>
+        <figcaption class="mono">Fig. 01 — Tanmay Parial, Medinipur, India</figcaption>
+      </figure>
 
-  <!-- About Section -->
-  <section id="about" class="about-section">
-    <div class="about-img">
-      <img src="Me.jpeg" alt="Tanmay Profile">
-    </div>
-    <div class="about-text">
-      <h2>About Me</h2>
-      <p>
-        I'm <b>Tanmay Parial</b>, a curious and data-driven mind currently Completed my <b>B.Tech in Computer science </b> from
-        <b>Maulana Abul Kalam Azad University of Technology, West Bengal</b>. My passion lies in uncovering insights from complex datasets and applying
-        <b>Machine Learning</b> techniques to solve real-world challenges.
-      </p>
-      <p>
-        With experience in <b>Power BI</b>, <b>SQL</b>, <b>Python</b>, and <b>Predictive Analytics</b>, I’ve developed interactive dashboards,
-        built ML models, and automated workflows that empower smarter decision-making.
-      </p>
-      <p>
-        Beyond analytics, I’m driven by creativity and problem-solving — I love transforming data into visual stories that are
-        both insightful and engaging. My long-term vision is to bridge the gap between <b>data science and business strategy</b>,
-        making complex analytics accessible and actionable for everyone.
-      </p>
-    </div>
-  </section>
-
-  <!-- Skills Section -->
-  <section id="skills">
-    <h2>Technical Skills</h2>
-    <div class="skills-grid">
-      <div class="skill">Power BI</div>
-      <div class="skill">Python</div>
-      <div class="skill">Machine Learning</div>
-      <div class="skill">SQL</div>
-      <div class="skill">JavaScript</div>
-      <div class="skill">ReactJS</div>
-      <div class="skill">MongoDB</div>
-      <div class="skill">TailwindCSS</div>
-    </div>
-  </section>
-
-  <!-- Projects Section -->
-  <section id="projects">
-    <h2>Projects</h2>
-    <div class="projects-grid">
-      <div class="project-card">
-        <img src="HR.jpeg" alt="HR Analytics">
-        <h3>HR Analytics Dashboard</h3>
-        <p>Interactive Power BI dashboard analyzing employee attrition, satisfaction, and engagement using DAX.</p>
-        <a href="https://github.com/Tanmayparial/HR-Analytics-Dashboard" target="_blank">View Project</a>
+      <div class="intro reveal">
+        <p class="mono label"><span class="dot"></span>Available for opportunities</p>
+        <h1>I build reliable software and turn data into <span class="soft">clear decisions.</span></h1>
+        <p class="lead">B.Tech in Information Technology graduate working with Java, Python, SQL, React and Power BI — from
+          payroll systems and test automation to HR analytics dashboards.</p>
+        <div class="actions">
+          <a href="#projects" class="btn">See projects</a>
+          <a href="resume.html" class="btn btn-ghost">Download CV ↗</a>
+        </div>
       </div>
-      <div class="project-card">
-        <img src="Market.jpeg" alt="Marketing Dashboard">
-        <h3>Marketing Campaign Analysis</h3>
-        <p>Analyzed campaign ROI and conversion trends using Power BI and advanced data modeling techniques.</p>
-        <a href="https://github.com/Tanmayparial/Marketing-Campaignanalysis" target="_blank">View Project</a>
+    </section>
+
+    <!-- Resume -->
+    <section class="section" id="resume">
+      <div class="section-label mono reveal">01 / Resume</div>
+
+      <div class="rows">
+        <div class="row reveal">
+          <div class="row-key mono">Education</div>
+          <div class="row-val">
+            <div class="head-line"><h3>MCKV Institute of Engineering</h3><span class="mono when">Jun 2025</span></div>
+            <p>B.Tech in Information Technology ·
+              <a class="text-link" href="https://drive.google.com/file/d/1EuQ_-qZ2tRZzigZGWHBxzQ9ycXJq3Bqp/view?usp=sharing" target="_blank" rel="noopener">CGPA 8.0 ↗</a></p>
+            <p class="muted small">Howrah, West Bengal, India</p>
+          </div>
+        </div>
+
+        <div class="row reveal">
+          <div class="row-key mono">Experience</div>
+          <div class="row-val">
+            <div class="head-line"><h3>Software Development Engineer Intern</h3><span class="mono when">Aug 2024</span></div>
+            <p class="muted small">Ardent Computech Pvt. Ltd.</p>
+            <ul class="bullets">
+              <li>Built a food ordering app on a <b>three-tier client-server architecture</b>, with the user interface, business rules and data access developed as independent modules.</li>
+              <li>Migrated application modules to a different framework to improve maintainability and scalability.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="row reveal">
+          <div class="row-key mono">Skills</div>
+          <div class="row-val kv">
+            <div><span class="mono">Languages</span><div class="tags"><span>C</span><span>Java (8+)</span><span>Python</span></div></div>
+            <div><span class="mono">Technologies / Frameworks</span><div class="tags"><span>HTML</span><span>CSS</span><span>React.js</span><span>Node.js</span><span>Express.js</span><span>MySQL / SQL</span><span>Tailwind CSS</span></div></div>
+            <div><span class="mono">Developer Tools / Platforms</span><div class="tags"><span>Linux</span><span>Git</span><span>GitHub</span><span>Wireshark</span></div></div>
+            <div><span class="mono">Data &amp; Testing</span><div class="tags"><span>Power BI</span><span>Selenium</span></div></div>
+            <div><span class="mono">Coursework</span><div class="tags"><span>Computer Networking</span><span>Operating Systems</span><span>Object Oriented Programming</span></div></div>
+          </div>
+        </div>
+
+        <div class="row reveal">
+          <div class="row-key mono">Certification</div>
+          <div class="row-val">
+            <h3>AWS Cloud Practitioner Essentials</h3>
+            <p>Basic understanding of AWS cloud computing, including global infrastructure, Amazon Redshift, pricing models, databases, networking and security.</p>
+          </div>
+        </div>
       </div>
-      <div class="project-card">
-        <img src="Job.jpeg" alt="Job Portal">
-        <h3>Job Portal (MERN)</h3>
-        <p>A dynamic job search and listing platform developed using React, NodeJS, Express, and MongoDB.</p>
-        <a href="https://career-door.netlify.app/" target="_blank">Live Demo</a>
+    </section>
+
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="section-label mono reveal">02 / Projects</div>
+
+      <div class="rows">
+        <details class="paper reveal">
+          <summary>
+            <span class="num mono">01</span>
+            <span class="paper-main"><span class="paper-title">Employee Payroll System</span><span class="paper-sub">Menu-driven Java payroll app for four employee types.</span></span>
+            <span class="meta mono">Java · OOP · OpenPDF</span>
+            <span class="plus" aria-hidden="true"></span>
+          </summary>
+          <div class="paper-body">
+            <p class="mono meta">Java · OOP · Collections · File I/O · OpenPDF</p>
+            <ul class="bullets">
+              <li>Developed an interactive, menu-driven Java payroll application managing four employee types (Full-Time, Part-Time, Contract, Intern) with add, search, update, remove and total-payroll features.</li>
+              <li>Designed an abstract <b>Employee</b> class with overridden salary, bonus and tax methods, applying abstraction, inheritance, encapsulation and polymorphism for type-specific pay rules.</li>
+              <li>Implemented automatic CSV storage to keep data between runs, sorting by name and net salary with Comparator, and PDF payslip export using OpenPDF.</li>
+              <li>Added input validation and exception handling to reject invalid, negative, empty and duplicate entries, keeping the app stable.</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="paper reveal">
+          <summary>
+            <span class="num mono">02</span>
+            <span class="paper-main"><span class="paper-title">HR Analytics Dashboard</span><span class="paper-sub">Attrition trends and HR KPIs in interactive dashboards.</span></span>
+            <span class="meta mono">Python · SQL · Power BI</span>
+            <span class="plus" aria-hidden="true"></span>
+          </summary>
+          <div class="paper-body">
+            <p class="mono meta">Python · SQL · Power BI</p>
+            <ul class="bullets">
+              <li>Cleaned and transformed employee data using SQL to ensure accuracy and consistency.</li>
+              <li>Performed Exploratory Data Analysis (EDA) to identify attrition trends and workforce patterns.</li>
+              <li>Developed interactive Power BI dashboards tracking key HR KPIs, including retention and attrition rates, enabling data-driven decisions.</li>
+              <li>Analyzed demographics, job roles and department-wise attrition to find key trends and improvement opportunities.</li>
+            </ul>
+            <a class="text-link" href="https://github.com/Tanmayparial/HR-Analytics-Dashboard" target="_blank" rel="noopener">View on GitHub ↗</a>
+          </div>
+        </details>
+
+        <details class="paper reveal">
+          <summary>
+            <span class="num mono">03</span>
+            <span class="paper-main"><span class="paper-title">Banking Automation</span><span class="paper-sub">Selenium test automation for banking workflows.</span></span>
+            <span class="meta mono">Python · Selenium</span>
+            <span class="plus" aria-hidden="true"></span>
+          </summary>
+          <div class="paper-body">
+            <p class="mono meta">Python · Selenium</p>
+            <ul class="bullets">
+              <li>Developed automation test scripts using Selenium and Python to validate banking workflows.</li>
+              <li>Designed and executed test cases for login, transactions and account operations.</li>
+              <li>Identified and reported defects, improving system reliability and <b>reducing manual testing effort by 30%</b>.</li>
+            </ul>
+            <a class="text-link" href="https://github.com/Tanmayparial/Bank-Automation-Framework-Selenium-Python-rd" target="_blank" rel="noopener">View on GitHub ↗</a>
+          </div>
+        </details>
+
+        <details class="paper reveal">
+          <summary>
+            <span class="num mono">04</span>
+            <span class="paper-main"><span class="paper-title">Marketing Campaign Analysis</span><span class="paper-sub">Campaign ROI and conversion trends.</span></span>
+            <span class="meta mono">Power BI · Modeling</span>
+            <span class="plus" aria-hidden="true"></span>
+          </summary>
+          <div class="paper-body">
+            <p>Analyzed campaign ROI and conversion trends using Power BI and advanced data modeling techniques.</p>
+            <a class="text-link" href="https://github.com/Tanmayparial/Marketing-Campaignanalysis" target="_blank" rel="noopener">View on GitHub ↗</a>
+          </div>
+        </details>
+
+        <details class="paper reveal">
+          <summary>
+            <span class="num mono">05</span>
+            <span class="paper-main"><span class="paper-title">Job Portal</span><span class="paper-sub">Job search and listing platform.</span></span>
+            <span class="meta mono">React · Node · MongoDB</span>
+            <span class="plus" aria-hidden="true"></span>
+          </summary>
+          <div class="paper-body">
+            <p>A dynamic job search and listing platform built with React, Node.js, Express and MongoDB.</p>
+            <a class="text-link" href="https://career-door.netlify.app/" target="_blank" rel="noopener">Live demo ↗</a>
+          </div>
+        </details>
       </div>
-      <div class="project-card">
-        <img src="ML.jpeg" alt="ML Project">
-        <h3>Flat Price Prediction</h3>
-        <p>Predictive analytics model using Linear Regression to estimate housing prices from real market data.</p>
-        <a href="https://colab.research.google.com/drive/1J7gfZBiYpzGb9eCWA06t3prcD35TeOQ_?usp=sharing" target="_blank">View Code</a>
+    </section>
+
+    <!-- Research -->
+    <section class="section" id="research">
+      <div class="section-label mono reveal">03 / Research &amp; Publication</div>
+
+      <div class="rows">
+        <details class="paper reveal">
+          <summary>
+            <span class="num mono">P1</span>
+            <span class="paper-main"><span class="paper-title">Application of KNN Supervised Machine Learning Algorithm in Real Estate Flat Price Prediction</span><span class="paper-sub">Published · Frost Academic</span></span>
+            <span class="meta mono">Publication</span>
+            <span class="plus" aria-hidden="true"></span>
+          </summary>
+          <div class="paper-body">
+            <p class="mono meta">KNN · Supervised Learning · Python</p>
+            <p>Applies the K-Nearest Neighbour supervised learning algorithm to predict flat prices from market factors such as
+              location, size, amenities and past sales trends.</p>
+            <a class="text-link" href="https://drive.google.com/file/d/1a6WrepFOFFDaMMtqy4F9APLgp0Q5HJHM/view?usp=sharing" target="_blank" rel="noopener">View publication ↗</a>
+          </div>
+        </details>
+
+        <details class="paper reveal">
+          <summary>
+            <span class="num mono">R2</span>
+            <span class="paper-main"><span class="paper-title">Skin Disease (Vitiligo &amp; Melanoma) Detection using Machine Learning</span><span class="paper-sub">Research work</span></span>
+            <span class="meta mono">Research</span>
+            <span class="plus" aria-hidden="true"></span>
+          </summary>
+          <div class="paper-body">
+            <p class="mono meta">KNN · Feature Extraction · Image Classification</p>
+            <p>Classifies skin images with K-Nearest Neighbour for early, affordable detection, reaching up to 98% precision.
+              Discusses data bias and interpretability, with future work on hybrid models and clinical testing.</p>
+            <a class="text-link" href="https://drive.google.com/file/d/1DjAKYf7OOrZyNeHT-yKb3rzhcdyYuA2W/view?usp=sharing" target="_blank" rel="noopener">Read paper ↗</a>
+          </div>
+        </details>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Research Work Section -->
-<section id="research" class="research-section">
-  <h2>Research Work</h2>
-  <div class="research-grid">
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="section-label mono reveal">04 / Contact</div>
+      <h2 class="reveal">Let's work together.</h2>
+      <button class="email reveal" id="copyEmail" data-email="tammayparial@gmail.com">
+        tammayparial@gmail.com <span class="mono" id="copyLabel">Copy</span>
+      </button>
+      <div class="contact-meta reveal">
+        <a href="tel:+918617888618">+91 86178 88618</a>
+        <span>Medinipur, India</span>
+      </div>
+      <div class="socials reveal">
+        <a href="https://www.linkedin.com/in/tanmay-parial-b324a0227/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="https://github.com/Tanmayparial5" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="resume.html">Resume ↗</a>
+      </div>
+    </section>
+  </main>
 
-    <div class="research-card">
-      <img src="ML.jpeg" alt="Real Estate ML Research">
-      <h3>Application of Machine Learning Algorithm in Real Estate (Flat) Price Prediction</h3>
-      <p>
-        This research focuses on leveraging supervised learning algorithms to predict flat prices based on key
-        market factors such as location, square footage, amenities, and previous sale trends. Using **Linear Regression**
-        and **Random Forest**, the study analyzes how data-driven approaches can accurately forecast property values and
-        assist in informed investment decisions.
-      </p>
-      <p>
-        The project also integrates a web-based prediction model developed using **Python**, **Pandas**, and **Scikit-Learn**, 
-        showcasing the practical application of machine learning in real estate analytics. The final results demonstrated 
-        improved prediction accuracy and provided valuable insights into the major drivers influencing real estate prices.
-      </p>
-      <a href="https://drive.google.com/file/d/1a6WrepFOFFDaMMtqy4F9APLgp0Q5HJHM/view?usp=sharing" target="_blank" class="btn">View Research</a>
-    </div>
-
-    <div class="research-card">
-      <img src="Melanoma.png" alt="Data Research">
-      <h3>Skin Disease(Vitiligo & Melanoma) Detection
-Using Machine Learning Algorithm</h3>
-      <p>
-This research focuses on detecting Vitiligo and Melanoma using the K-Nearest Neighbour (KNN) algorithm. 
-The system analyzes skin images through feature extraction and classification to provide early, accurate, and affordable disease detection. 
-KNN was chosen for its efficiency and high accuracy, achieving up to 98% precision in identifying skin conditions. The study highlights 
-the potential of machine learning to improve medical diagnostics while addressing challenges like data bias and interpretability.
- Future work aims to enhance model performance through hybrid approaches and real-world clinical testing.
-  <a href="https://drive.google.com/file/d/1DjAKYf7OOrZyNeHT-yKb3rzhcdyYuA2W/view?usp=sharing" target="_blank" class="btn">View Research</a>
-      </p>
-    </div>
-
-  </div>
-</section>
-
-
-  <!-- Contact Section -->
-  <section id="contact">
-    <h2>Contact Me</h2>
-    <form action="mailto:tanmayparial9735@gmail.com" method="post" enctype="text/plain">
-      <input type="text" name="name" placeholder="Your Name" required>
-      <input type="email" name="email" placeholder="Your Email" required>
-      <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
-      <button type="submit" class="btn">Send Message</button>
-    </form>
-    <div class="socials">
-      <a href="https://www.linkedin.com/in/TanmayParial" target="_blank">LinkedIn</a> |
-      <a href="https://github.com/TanmayParial" target="_blank">GitHub</a>
-    </div>
-  </section>
-
-  <footer>
-    <p>© 2025 Tanmay Parial. All rights reserved.</p>
+  <footer class="mono">
+    <span>© <span id="year"></span> Tanmay Parial · Medinipur, India</span>
+    <a href="#home">Back to top ↑</a>
   </footer>
 
+  <div class="toast" id="toast"></div>
   <script src="script.js"></script>
 </body>
 </html>
